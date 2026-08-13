@@ -1,0 +1,59 @@
+body{
+  background-color: rgb(10,0,53);
+}
+.flex{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+hr{
+  width: 100%;
+}
+form{
+  background-color: rgb(51 ,0 ,170);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+label{margin-top: 10px;}
+select,form input{
+  width: 100%;
+  height: 30px;
+  border-radius: 8px;
+  outline: none;
+  border: none;
+  margin-top: 4px;
+}
+button{
+  margin-top: 20px;
+  border: none;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+}
+.disabeld{
+  background-color: gray !important;
+
+}
+/* ------model------- */
+#model{
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.596);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#model-content{
+  background-color: white;
+  width: 80%;
+  height: 50px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
